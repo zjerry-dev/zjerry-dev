@@ -1,6 +1,6 @@
 # 你好，我是 Jerry 👋
 
-> 这里是我的 GitHub 主页。仓库命名必须是 `<用户名>/<用户名>`，README 才会显示在主页。
+> 这里是我的 GitHub 主页。仓库命名必须是 `zjerry-dev/zjerry-dev`，README 才会显示在主页。
 
 ## 关于我
 
@@ -20,19 +20,12 @@
 
 | 项目 | 说明 | 技术 |
 |---|---|---|
-| [苍穹外卖](https://github.com/<username>/sky-take-out) | 外卖系统，含员工/分类/菜品/套餐/购物车/订单/支付/统计 | Spring Boot · MyBatis · Redis · WebSocket |
-| [校园员工管理系统](https://github.com/<username>/campus-employee-manager) | CRUD 练习，重点 XML 动态 SQL 与分页 | MyBatis · MySQL |
-| [校园商品库存系统](https://github.com/<username>/campus-product-inventory) | 实体映射与派生查询练习 | Spring Data JPA |
-| [个人博客](https://github.com/<username>/blog) | 项目复盘与技术笔记 | HTML · CSS · GitHub Pages |
+| [苍穹外卖](https://github.com/zjerry-dev/sky-take-out) | 外卖系统，含员工/分类/菜品/套餐/购物车/订单/支付/统计 | Spring Boot · MyBatis · Redis · WebSocket |
+| [校园员工管理系统](https://github.com/zjerry-dev/campus-employee-manager) | CRUD 练习，重点 XML 动态 SQL 与分页 | MyBatis · MySQL |
+| [校园商品库存系统](https://github.com/zjerry-dev/campus-product-inventory) | 实体映射与派生查询练习 | Spring Data JPA |
+| [个人博客](https://github.com/zjerry-dev/blog) | 项目复盘与技术笔记 | HTML · CSS · GitHub Pages |
 
 ## 联系方式
 
 - 邮箱：3313173753@qq.com
-- 博客：https://<username>.github.io/blog/
-
-<!--
-使用说明（提交前删掉这段注释）：
-1. 把所有 <username> 替换成你的 GitHub 用户名
-2. 仓库名必须是 <username>/<username>，例如 jerry/jerry
-3. 这个 README 会显示在你的 GitHub 个人主页顶部
--->
+- 博客：https://zjerry-dev.github.io/blog/
