@@ -1,6 +1,6 @@
 # 你好，我是 Jerry 👋
 
-> 这里是我的 GitHub 主页。仓库命名必须是 `zjerry-dev/zjerry-dev`，README 才会显示在主页。
+> Java 后端方向 · Spring Boot / MyBatis / MySQL / Redis —— 在校生，正在把学过的技术做成能跑起来的项目。
 
 ## 关于我
 
